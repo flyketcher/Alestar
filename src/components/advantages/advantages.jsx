@@ -1,4 +1,4 @@
-import styles from './advantages.module.css'
+import styles from './Advantages.module.css'
 import Stars from  '../../assets/Stars.svg'
 import Building_bank from '../../assets/Building_bank.svg'
 import Suitcase from '../../assets/Suitcase.svg'

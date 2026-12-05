@@ -1,10 +1,10 @@
-import styles from './about_us.module.css'
+import styles from './AboutUs.module.css'
 import Car from  '../../assets/Car.svg'
 import Tick from '../../assets/Tick.svg'
 import cargoCar from '../../assets/Cargo car.svg'
 import Head from '../../assets/Head.svg'
 import threeCars from '../../assets/three_cars.png'
-function About_us(){
+function AboutUs(){
     return(
         <section id="about_us">
             <div className="container">
@@ -49,4 +49,4 @@ function About_us(){
         </section>
     )
 }
-export default About_us
+export default AboutUs

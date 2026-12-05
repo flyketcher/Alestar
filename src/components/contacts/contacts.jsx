@@ -1,4 +1,4 @@
-import styles from './contacts.module.css'
+import styles from './Contacts.module.css'
 import Phonecall from  '../../assets/Phonecall.svg'
 import Mail from '../../assets/Mail.svg'
 import Whatsapp_logo from '../../assets/Whatsapp-logo.svg'

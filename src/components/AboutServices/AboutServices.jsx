@@ -1,7 +1,6 @@
-import { useState } from 'react';
-import styles from './about_services.module.css'
+import styles from './AboutServices.module.css'
 import Service from './Service';
-function About_services(){
+function AboutServices(){
     return(
         <section className='about_services'>
             <div className='container'>
@@ -140,4 +139,4 @@ function About_services(){
         </section>
     )
 }
-export default About_services
+export default AboutServices

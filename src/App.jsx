@@ -1,11 +1,10 @@
-import { useState } from 'react'
 import Header from './components/Header/Header'
 import Banner from './components/Banner/Banner'
-import About_us from './components/about_us/about_us'
+import AboutUs from './components/AboutUs/AboutUs'
 import Services from './components/services/services'
-import About_services from './components/about_services/about_services'
-import Advantages from './components/advantages/advantages'
-import Contacts from './components/contacts/contacts'
+import AboutServices from './components/AboutServices/AboutServices'
+import Advantages from './components/Advantages/Advantages'
+import Contacts from './components/Contacts/Contacts'
 import Footer from './components/Footer/Footer'
 import './App.css'
 
@@ -14,9 +13,9 @@ function App() {
     <>
       <Header/>
       <Banner/>
-      <About_us/>
+      <AboutUs/>
       <Services/>
-      <About_services/>
+      <AboutServices/>
       <Advantages/>
       <Contacts/>
       <Footer/>

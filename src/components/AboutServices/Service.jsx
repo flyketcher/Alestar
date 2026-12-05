@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import styles from './about_services.module.css'
+import styles from './AboutServices.module.css'
 function Service({title,children}){
     const [activeState,setActiveState] = useState(false);
     return(

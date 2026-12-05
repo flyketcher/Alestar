@@ -1,4 +1,4 @@
-import styles from './services.module.css'
+import styles from './Services.module.css'
 import Blocknote from '../../assets/Blocknote.svg'
 import turnkeyCar from '../../assets/Turnkey_car.svg'
 import Wheel from '../../assets/Wheel.svg'
