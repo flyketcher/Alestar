@@ -10,7 +10,7 @@ import './App.css'
 
 function App() {
   return (
-    <>
+    <main>
       <Header/>
       <Banner/>
       <AboutUs/>
@@ -19,7 +19,7 @@ function App() {
       <Advantages/>
       <Contacts/>
       <Footer/>
-    </>
+    </main>
   )
 }
 export default App
