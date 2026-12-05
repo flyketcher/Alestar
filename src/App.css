@@ -16,7 +16,7 @@ button{
     display: block;
     text-align: left;
 }
-body{
+main{
     background-image: url('./assets/Port-of-Felixstowe_1x.jpeg');
     background-size: cover;
     background-position: center;
@@ -47,7 +47,7 @@ a{
     color: #000000;
 }
 li>a:hover{color: #1b5745;}
-main{
+.banner{
     background-color: #ebeff2;
     padding: 100px 0;
 }
