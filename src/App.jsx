@@ -10,16 +10,18 @@ import './App.css'
 
 function App() {
   return (
-    <main>
-      <Header/>
-      <Banner/>
-      <AboutUs/>
-      <Services/>
-      <AboutServices/>
-      <Advantages/>
-      <Contacts/>
-      <Footer/>
-    </main>
+    <>
+      <Header />
+      <main>
+        <Banner />
+        <AboutUs />
+        <Services />
+        <AboutServices />
+        <Advantages />
+        <Contacts />
+      </main>
+      <Footer />
+    </>
   )
 }
 export default App
